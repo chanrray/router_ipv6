@@ -1,0 +1,2 @@
+路由器只放行了内网端口没有放行外网端口，需手动添加：
+iptables -A INPUT -p tcp --dport 8989 -j ACCEPT
